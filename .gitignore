@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Зависимости
+/build/
+/dist/
+*.egg-info/
+*.egg
+
+# Логи и результаты
+/logs/
+/output/
+/data/  # Если правила не нужно хранить в Git
+/temp_*.docx
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Исключения
+# Если нужно добавить что-то из игнорируемой папки:
+# !/data/regulation_rules.json
